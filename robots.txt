@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /tests/
+Disallow: /node_modules/
+Disallow: /package.json
+Disallow: /*.md$
+Disallow: /BLOG_ARTICULOS.txt
+Disallow: /CAMBIOS_REALIZADOS.txt
+
+Sitemap: https://www.cri-tenerife.com/sitemap.xml
