@@ -575,3 +575,16 @@ img { image-rendering: auto; }
 .guide-tag { max-width:100%; }
 .post-related-grid .card-body h3, .guides-band .card-body h3, .blog-complete-grid .card-body h3 { font-size:1.18rem; line-height:1.25; }
 .guide-promo + .guide-promo { margin-top:14px; }
+
+/* Quiénes somos: equipo por áreas */
+.team-group { margin-top:52px; }
+.team-group-title { text-align:center; font-size:1.25rem; color:var(--brown-dark); margin:0 0 22px; }
+.team-photo-empty { display:flex; align-items:center; justify-content:center; background:linear-gradient(160deg,#efe7e1,#e2d6cd); }
+.team-photo-empty span { font-size:2.4rem; font-weight:600; letter-spacing:.04em; color:var(--brown); }
+@media (min-width: 1051px) { .team-grid.four { grid-template-columns:repeat(auto-fit,210px); justify-content:center; max-width:894px; margin:0 auto; } }
+
+/* Figuras dentro de artículos (infografías, fotos verticales) */
+.post-figure { margin:0 0 40px; }
+.post-figure img { display:block; width:100%; height:auto; border-radius:20px; box-shadow:var(--shadow); }
+.post-figure figcaption { margin-top:10px; font-size:.86rem; color:var(--muted); text-align:center; }
+.post-figure-narrow { max-width:420px; margin:28px auto 32px; }
