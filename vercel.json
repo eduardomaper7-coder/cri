@@ -1,0 +1,290 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/tecnologia{/}?",
+      "destination": "/tecnologia.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/videos{/}?",
+      "destination": "/tecnologia.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/productos{/}?",
+      "destination": "/tecnologia.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/quienes-somos{/}?",
+      "destination": "/quienes-somos.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/contacto{/}?",
+      "destination": "/contacto.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/noticias{/}?",
+      "destination": "/blog.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/tratamientos{/}?",
+      "destination": "/fisioterapia.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios{/}?",
+      "destination": "/fisioterapia.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios-de-fisioterapia{/}?",
+      "destination": "/fisioterapia.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/metodos{/}?",
+      "destination": "/fisioterapia.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios-medicos{/}?",
+      "destination": "/servicios-medicos.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/artrosis-sin-dolor{/}?",
+      "destination": "/unidad-artrosis.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios/artrosis-sin-dolor{/}?",
+      "destination": "/unidad-artrosis.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios/cirugia-ortopedica-y-traumatologica{/}?",
+      "destination": "/traumatologia.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios/medicina-fisica-y-rehabilitacion{/}?",
+      "destination": "/servicios-medicos.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios/neurocirugia{/}?",
+      "destination": "/neurocirugia.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios/reumatologia{/}?",
+      "destination": "/reumatologia.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios/unidad-de-medicina-regenerativa{/}?",
+      "destination": "/unidad-intervencionismo-medicina-regenerativa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios/electrolisis-percutanea-ecoguiada-epi{/}?",
+      "destination": "/fisioterapia-invasiva.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios/puncion-seca{/}?",
+      "destination": "/fisioterapia-invasiva.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios/fisioterapia-invasiva{/}?",
+      "destination": "/fisioterapia-invasiva.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios/fisioterapia-de-suelo-pelvico{/}?",
+      "destination": "/fisioterapia-suelo-pelvico.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios/metodo-en-femenino{/}?",
+      "destination": "/fisioterapia-suelo-pelvico.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios/fisioterapia-neurologica{/}?",
+      "destination": "/fisioterapia-neurologica.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios/fisioterapia-pediatrica{/}?",
+      "destination": "/fisioterapia-pediatrica.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios/fisioterapia-preparto-y-postparto{/}?",
+      "destination": "/fisioterapia-preparto-postparto.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios/fisioterapia-traumatologica{/}?",
+      "destination": "/fisioterapia-traumatologica.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios/fisioterapia-cardiaca{/}?",
+      "destination": "/fisioterapia.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios/fisioterapia-cardiorespiratoria{/}?",
+      "destination": "/fisioterapia.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios/drenaje-linfatico-manual{/}?",
+      "destination": "/terapia-manual.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios/terapia-manual{/}?",
+      "destination": "/terapia-manual.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios/terapia-acuatica{/}?",
+      "destination": "/terapia-acuatica-adeje.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/servicios/spine-school{/}?",
+      "destination": "/pilates-terapeutico.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/cri-tenerife-pone-en-marcha-acompanamiento-al-nacimiento{/}?",
+      "destination": "/acompanamiento-al-nacimiento.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/consecuencias-del-confinamiento-en-la-salud-muscular-y-articular{/}?",
+      "destination": "/consecuencias-confinamiento-salud-muscular-articular.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/cri-pone-en-marcha-su-metodo-en-femenino{/}?",
+      "destination": "/fisioterapia-suelo-pelvico.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/cri-tenerife-ofrece-el-metodo-en-femenino-menopausia{/}?",
+      "destination": "/nesa-menopausia.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/dia-internacional-de-las-personas-mayores{/}?",
+      "destination": "/dia-internacional-personas-mayores.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/dolor-y-confinamiento{/}?",
+      "destination": "/dolor-confinamiento-prevenir-dolor-cronico.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/fisioterapia-para-la-recuperacion-de-pacientes-de-covid19{/}?",
+      "destination": "/fisioterapia-recuperacion-covid19.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/la-dra-marta-ramirez-se-une-al-equipo-medico-de-cri-rambla{/}?",
+      "destination": "/dra-marta-ramirez-cri.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/la-tecnologia-alemana-que-esta-revolucionando-el-tratamiento-de-la-artrosis{/}?",
+      "destination": "/tecnologia-alemana-tratamiento-artrosis.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/manuel-artiles-se-recupera-con-fisioterapia-neurologica-tras-un-accidente-cerebrovascular{/}?",
+      "destination": "/manuel-artiles-fisioterapia-neurologica.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/mili-garcia-senala-la-importancia-de-preparar-la-musculatura-del-suelo-pelvico-para-el-momento-del-parto{/}?",
+      "destination": "/fisioterapia-preparto-postparto.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/paula-lopez-el-ejercicio-fisico-durante-el-embarazo-facilita-el-parto-y-la-recuperacion-tras-el-mismo{/}?",
+      "destination": "/fisioterapia-preparto-postparto.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/beatriz-pajuelo-el-masaje-perineal-aumenta-la-elasticidad-y-el-flujo-sanguineo-de-los-tejidos-provocando-que-el-perine-se-encuentre-mas-relajado-a-la-hora-del-parto{/}?",
+      "destination": "/fisioterapia-preparto-postparto.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/nesa-clave-para-transformar-la-experiencia-de-la-menopausia{/}?",
+      "destination": "/nesa-menopausia.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/nueva-unidad-de-intervencionismo-ecoguiado-y-medicina-regenerativa-en-cri-rambla{/}?",
+      "destination": "/unidad-intervencionismo-medicina-regenerativa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/protocolo-de-seguridad-e-higienizacion{/}?",
+      "destination": "/protocolo-seguridad-higienizacion.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/rehabilitacion-de-suelo-pelvico-en-pacientes-con-cancer-de-mama{/}?",
+      "destination": "/suelo-pelvico-cancer-mama.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/tratamiento-del-deportista-de-padel-en-cri{/}?",
+      "destination": "/tratamiento-deportista-padel.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/tratamiento-integral-de-hernia-discal-en-cri-rambla{/}?",
+      "destination": "/hernia-discal-tratamiento-integral.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/unidad-fisioterapia-avanzada-cri{/}?",
+      "destination": "/unidad-fisioterapia-avanzada.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/noticias/page/:resto*{/}?",
+      "destination": "/blog.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/:resto*{/}?",
+      "destination": "/blog.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/:resto*{/}?",
+      "destination": "/blog.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/author/:resto*{/}?",
+      "destination": "/blog.html",
+      "statusCode": 301
+    }
+  ]
+}

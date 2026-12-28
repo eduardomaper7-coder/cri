@@ -8,7 +8,7 @@
 - Tratamiento del deportista de pádel en CRI -> tratamiento-deportista-padel.html
 - Rehabilitación de suelo pélvico en pacientes con cáncer de mama -> suelo-pelvico-cancer-mama.html
 - Neuromodulación: apoyo para el dolor, el sueño y la recuperación deportiva -> neuromodulacion-dolor-sueno-recuperacion.html
-- La tecnología alemana que está revolucionando el tratamiento de la artrosis -> tecnologia-alemana-tratamiento-artrosis.html
+- Resonancia terapéutica MBST® en la artrosis: qué es y qué se sabe -> tecnologia-alemana-tratamiento-artrosis.html
 - Manuel Artiles se recupera con fisioterapia neurológica tras un accidente cerebrovascular -> manuel-artiles-fisioterapia-neurologica.html
 - Fisioterapia para la recuperación de pacientes de COVID-19 -> fisioterapia-recuperacion-covid19.html
 - Consecuencias del confinamiento en la salud muscular y articular -> consecuencias-confinamiento-salud-muscular-articular.html
@@ -25,3 +25,9 @@
 - Incontinencia urinaria y suelo pélvico: fisioterapia tras el parto, en la menopausia y en el deporte -> suelo-pelvico-incontinencia-tenerife.html
 - Fascitis plantar y dolor de talón: causas y tratamientos que funcionan -> fascitis-plantar-dolor-talon-tenerife.html
 - Artrosis: cómo tratarla sin cirugía y cuándo plantear una prótesis -> artrosis-tratamiento-sin-cirugia-tenerife.html
+- PRP o ácido hialurónico para la rodilla: diferencias, evidencia y cuándo se plantean -> prp-acido-hialuronico-rodilla-tenerife.html
+- Rotura del manguito rotador: ¿hay que operar siempre? -> rotura-manguito-rotador-tenerife.html
+- Hombro congelado (capsulitis adhesiva): fases, duración y tratamiento -> hombro-congelado-capsulitis-adhesiva-tenerife.html
+- Dolor de cadera: qué indica según la zona y cómo se trata -> dolor-de-cadera-tenerife.html
+- Codo de tenista en jugadores de pádel: por qué duele y cómo volver a la pista -> codo-de-tenista-padel-tenerife.html
+- Rehabilitación tras un ictus: guía para pacientes y familias en Tenerife -> rehabilitacion-ictus-tenerife.html
